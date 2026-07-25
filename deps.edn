@@ -3,6 +3,11 @@
          metosin/malli       {:mvn/version "0.11.0"}
          selmer/selmer       {:mvn/version "1.12.59"}}
 
+ :donut/lib {:name           party.donut/email
+             :description    "constructs emails independent of whatever email service you use"
+             :github         "donut-party/email"
+             :version-prefix "0.0"}
+
  :aliases
  {:dev
   {:extra-deps  {ring/ring {:mvn/version "1.9.4"}}
@@ -16,6 +21,6 @@
    :exec-fn     cognitect.test-runner.api/test}
 
   :build
-  {:deps       {io.github.seancorfield/build-clj
-                {:git/tag "v0.6.6" :git/sha "171d5f1"}}
-   :ns-default build}}}
+  {:deps       {io.github.donut-party/framework-build
+                {:git/sha "912e0b0ffc914cf1b5824650268307062d92e40c"}}
+   :ns-default donut.build}}}
